@@ -129,6 +129,34 @@ Tablet ordering app for Oracle Simphony Gen2.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [📊 Simphony Export Combiner](https://github.com/Syarif170318/simphony-export-combiner)
+Combines Simphony export files into one Excel workbook.
+
+<sub>Python · Streamlit</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### [🗂️ Office Equipment Catalog](https://github.com/Syarif170318/office-equipment-catalog)
+Equipment records with role-based access and a REST API.
+
+<sub>Laravel · MySQL</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [📡 Hotel AirPlay Receiver](https://github.com/Syarif170318/hotel-airplay-receiver)
+Hotel adaptation of an open source (GPL-3.0) receiver.
+
+<sub>Kotlin · Android TV</sub>
+
+</td>
+</tr>
 </table>
 
 <sub>Most source code is private. The project pages show features and architecture; a demo is available on request.</sub>
