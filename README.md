@@ -93,6 +93,42 @@ Hotel IPTV management platform with PMS integration.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [📺 Samsung Tizen TV Launcher](https://github.com/Syarif170318/samsung-tizen-tv-launcher)
+Hotel TV launcher for Samsung Hospitality TVs.
+
+<sub>JavaScript · Tizen</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### [🤖 Android TV Launcher](https://github.com/Syarif170318/android-tv-launcher)
+Home launcher for hotel Android TVs.
+
+<sub>Java · Android TV</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [🔄 Lynkcloud PMS Sync](https://github.com/Syarif170318/lynkcloud-pms-sync)
+Sends guest events from Oracle OHIP to Samsung Lynkcloud.
+
+<sub>Node.js · GraphQL · MySQL</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### [📱 Simphony Tablet POS](https://github.com/Syarif170318/simphony-tablet-pos)
+Tablet ordering app for Oracle Simphony Gen2.
+
+<sub>Flutter · Dart</sub>
+
+</td>
+</tr>
 </table>
 
 <sub>Most source code is private. The project pages show features and architecture; a demo is available on request.</sub>
