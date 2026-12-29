@@ -147,6 +147,19 @@ Professional resume with skills, experience & project portfolio
 
 </div>
 
+### 🗂️ Project Showcases
+
+> Overviews and architecture of private projects.
+
+| Project | What it does |
+| :--- | :--- |
+| **[OPERA Cloud Migration Toolkit](https://github.com/Syarif170318/opera-cloud-migration-toolkit)** | Data migration into OPERA Cloud from CSV/Excel via OHIP |
+| **[Hotel IPTV Console](https://github.com/Syarif170318/hotel-iptv-console)** | In-room TV server with Android TV and Samsung Tizen launchers |
+| **[PMS Integration Middleware](https://github.com/Syarif170318/pms-integration-middleware)** | Real-time sync between Oracle OHIP and hotel TV systems |
+| **[Simphony POS](https://github.com/Syarif170318/simphony-pos-showcase)** | Web dashboard and Android tablet POS for Simphony Gen2 |
+| **[OPERA Profile Tools](https://github.com/Syarif170318/opera-profile-tools)** | Bulk profile updates and data migration tools |
+| **[Spa Voucher System](https://github.com/Syarif170318/spa-voucher-system)** | PDF spa vouchers from OPERA reservations |
+
 ### 🔒 Enterprise & Production Work *(Private Repositories)*
 
 > Production systems built for hospitality clients. Source code is private — **available for demo & technical discussion during interviews.**
