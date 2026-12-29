@@ -159,7 +159,7 @@ Hotel adaptation of an open source (GPL-3.0) receiver.
 </tr>
 </table>
 
-<sub>Most source code is private. The project pages show features and architecture; a demo is available on request.</sub>
+🔒 **The full source code of these projects is kept in private repositories.** Each project page shows features and architecture; I can show the code and a live demo during an interview.
 
 ## Tech stack
 
